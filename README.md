@@ -1,4 +1,4 @@
-<div align="center">
+<!--<div align="center">
   <h3>💻 Estatísticas Gerais do GitHub</h3>
   
   <p align="center">
