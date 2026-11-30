@@ -15,11 +15,20 @@ Segurança Ofensiva · Redes · Desenvolvimento Back-end
 
 <br>
 
-### Calebe
-Técnico em Redes de Computadores e graduando em **Ciência da Computação** pela **Universidade Federal do Ceará (UFC)**. 
-Atualmente, direciono meus estudos e pesquisas para **Segurança Ofensiva (Red Team)** administração de sistemas Linux e desenvolvimento back-end.
+<div align="left" width="48%">
+
+### Sobre mim
+
+Técnico em Redes de Computadores e graduando em **Ciência da Computação** pela **Universidade Federal do Ceará (UFC)**.
+
+Atualmente, direciono meus estudos e pesquisas para **Segurança Ofensiva (Red Team)**, administração de sistemas Linux e desenvolvimento back-end.
+
+</div>
+
+<div align="right" width="48%">
 
 ### Linguagens & Ferramentas
+
 **Desenvolvimento & Dados**  
 ![Python](https://img.shields.io/badge/Python-15161E?style=flat-square&logo=python&logoColor=e0af68)
 ![PHP](https://img.shields.io/badge/PHP-15161E?style=flat-square&logo=php&logoColor=bb9af7)
@@ -39,6 +48,12 @@ Atualmente, direciono meus estudos e pesquisas para **Segurança Ofensiva (Red T
 ![Docker](https://img.shields.io/badge/Docker-15161E?style=flat-square&logo=docker&logoColor=7aa2f7)
 ![Git](https://img.shields.io/badge/Git-15161E?style=flat-square&logo=git&logoColor=f7768e)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-15161E?style=flat-square&logo=githubactions&logoColor=7aa2f7)
+
+</div>
+
+<br clear="both"/>
+
+---
 
 ### Projetos
 
