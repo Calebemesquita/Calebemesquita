@@ -6,11 +6,15 @@
 Segurança Ofensiva · Redes · Desenvolvimento Back-end
 
 <br>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-15161E?style=for-the-badge&logo=linkedin&logoColor=7aa2f7)](https://linkedin.com/in/)
 [![HackTheBox](https://img.shields.io/badge/Hack%20The%20Box-15161E?style=for-the-badge&logo=hackthebox&logoColor=9ece6a)](https://app.hackthebox.com/profile/)
 [![PortSwigger](https://img.shields.io/badge/PortSwigger%20Academy-15161E?style=for-the-badge&logo=burpsuite&logoColor=ff9e64)](https://portswigger.net/web-security)
+
 </div>
+
 <br>
+
 ### Calebe
 Técnico em Redes de Computadores e graduando em **Ciência da Computação** pela **Universidade Federal do Ceará (UFC)**. 
 Atualmente, direciono meus estudos e pesquisas para **Segurança Ofensiva (Red Team)** administração de sistemas Linux e desenvolvimento back-end.
