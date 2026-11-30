@@ -56,8 +56,8 @@ Atualmente, direciono meus estudos e pesquisas para **Segurança Ofensiva (Red T
 
 <br>
 
-### Projetos
-
+### Projetos (Ajeitar calebe)
+<!--
 > **Segurança**
 >
 > **[Arsenal Red Team & Writeups](https://github.com/seu-usuario/seu-repo)** — Metodologia de pentest e resolução de laboratórios.  
