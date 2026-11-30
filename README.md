@@ -2,7 +2,7 @@
 
 # Calebe Mesquita
 
-**Ciência da Computação — UFC Campus Quixadá**
+**Ciência da Computação — UFC Campus Quixadá**<br>
 Segurança Ofensiva · Redes · Desenvolvimento Back-end
 
 <br>
@@ -15,7 +15,9 @@ Segurança Ofensiva · Redes · Desenvolvimento Back-end
 
 <br>
 
-<div align="left" width="48%">
+<table>
+  <tr>
+    <td valign="top" width="50%">
 
 ### Sobre mim
 
@@ -23,37 +25,36 @@ Técnico em Redes de Computadores e graduando em **Ciência da Computação** pe
 
 Atualmente, direciono meus estudos e pesquisas para **Segurança Ofensiva (Red Team)**, administração de sistemas Linux e desenvolvimento back-end.
 
-</div>
-
-<div align="right" width="48%">
+</td>
+    <td valign="top" width="50%">
 
 ### Linguagens & Ferramentas
 
-**Desenvolvimento & Dados**  
+**Desenvolvimento & Dados**<br>
 ![Python](https://img.shields.io/badge/Python-15161E?style=flat-square&logo=python&logoColor=e0af68)
 ![PHP](https://img.shields.io/badge/PHP-15161E?style=flat-square&logo=php&logoColor=bb9af7)
 ![C++](https://img.shields.io/badge/C++-15161E?style=flat-square&logo=cplusplus&logoColor=7dcfff)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15161E?style=flat-square&logo=postgresql&logoColor=7aa2f7)
 ![MySQL](https://img.shields.io/badge/MySQL-15161E?style=flat-square&logo=mysql&logoColor=ff9e64)
 
-**Segurança Ofensiva**  
+**Segurança Ofensiva**<br>
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-15161E?style=flat-square&logo=burpsuite&logoColor=ff9e64)
 ![Nmap](https://img.shields.io/badge/Nmap-15161E?style=flat-square&logo=gnubash&logoColor=7aa2f7)
 ![ffuf](https://img.shields.io/badge/ffuf-15161E?style=flat-square&logo=gnubash&logoColor=f7768e)
 ![nuclei](https://img.shields.io/badge/nuclei-15161E?style=flat-square&logo=gnubash&logoColor=9ece6a)
 
-**Redes & Infraestrutura**  
+**Redes & Infraestrutura**<br>
 ![Linux](https://img.shields.io/badge/Linux-15161E?style=flat-square&logo=linux&logoColor=e0af68)
 ![Wireshark](https://img.shields.io/badge/Wireshark-15161E?style=flat-square&logo=wireshark&logoColor=7dcfff)
 ![Docker](https://img.shields.io/badge/Docker-15161E?style=flat-square&logo=docker&logoColor=7aa2f7)
 ![Git](https://img.shields.io/badge/Git-15161E?style=flat-square&logo=git&logoColor=f7768e)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-15161E?style=flat-square&logo=githubactions&logoColor=7aa2f7)
 
-</div>
+</td>
+  </tr>
+</table>
 
-<br clear="both"/>
-
----
+<br>
 
 ### Projetos
 
