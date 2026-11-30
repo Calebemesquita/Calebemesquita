@@ -58,4 +58,34 @@ Atualmente, direciono meus estudos e pesquisas para **Segurança Ofensiva (Red T
 
 ### Projetos
 
+> **Segurança**
+>
+> **[Arsenal Red Team & Writeups](https://github.com/seu-usuario/seu-repo)** — Metodologia de pentest e resolução de laboratórios.  
+> `Burp Suite` · `Pentest Web` · `Red Team`
+>
+> **[arkj-tdi](https://github.com/seu-usuario/seu-repo)** — Auditoria e gravação automatizada de sessões de terminal em testes de intrusão.  
+> `Bash` · `Linux`
+
+<br>
+
+> **Web**
+>
+> **[Sistema Web Almoxarifado](https://github.com/seu-usuario/almoxarifado)** — Evolução, CI/CD e backups criptografados do sistema de gestão do campus.  
+> `PHP` · `MySQL` · `GitHub Actions`
+>
+> **[Achados e Perdidos UFC](https://github.com/seu-usuario/seu-repo)** — API REST com arquitetura MVC e banco relacional.  
+> `PHP` · `PostgreSQL`
+
+<br>
+
+> **Redes**
+>
+> **[SecTop](https://github.com/seu-usuario/sectop)** — Diagnóstico de sockets de rede em tempo real via Linux Netlink.  
+> `C++` · `Linux`
+>
+> **[Automação BGP](https://github.com/seu-usuario/seu-repo)** — Provisionamento automatizado de roteamento dinâmico e topologias virtuais.  
+> `FRRouting` · `NetBox` · `Python`
+>
+> **[Monitoramento Distribuído](https://github.com/seu-usuario/seu-repo)** — Telemetria multi-threaded com serialização binária TCP e alertas UDP multicast.  
+> `Python` · `Sockets`
 ##### ajeitar
